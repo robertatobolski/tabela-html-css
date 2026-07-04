@@ -1,0 +1,36 @@
+table{
+    width: 80%;
+    margin: 7% auto;
+    border-collapse: collapse;
+    box-shadow: 0px 0px 30px #e3e3e3;
+    font-family: 'Poppins', sans-serif;
+    border-bottom: 3px solid rgb(7, 103, 135);
+}
+
+th{
+    background: rgb(7, 103, 135);
+    color: #fff;
+    font-weight: bold;
+    font-size: 35px;
+    padding: 25px;
+    text-align: center;
+}
+
+th:first-child{
+    border-top-left-radius: 10px;
+}
+
+th:last-child {
+    border-top-right-radius: 10px;
+}
+
+td{
+    color: #000;
+    font-size: 30px;
+    padding: 25px;
+    text-align: center;
+}
+
+tbody tr:nth-child(2){
+background: rgb(227, 227, 227);
+}
